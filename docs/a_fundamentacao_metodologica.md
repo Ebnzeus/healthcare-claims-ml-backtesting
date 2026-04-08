@@ -1,6 +1,6 @@
 # Fundamentação Teórica da Metodologia de Classificação e Backtesting de Sinistros
 
-**Autor:** Manus AI
+**Autor:** Elizeu Barboza do Nascimento 
 
 **Data:** 05 de Janeiro de 2026
 
